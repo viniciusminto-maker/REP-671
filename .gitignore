@@ -1,0 +1,18 @@
+# configuração local (IPs e SENHAS dos relógios) — não vai para o git
+config.json
+
+# dados gerados pelo programa
+AFD/
+logs/
+fotos/
+*.xlsx
+*.xlsm
+
+# build do exe
+build/
+dist/
+.venv_build/
+*.spec
+*.exe
+__pycache__/
+*.pyc

@@ -1,0 +1,31 @@
+{
+  "excel": "",
+  "pasta_fotos": "",
+  "pasta_afd": "C:\\Users\\ViniciusRanzoniMinto\\Desktop\\RELOGIOS_EXCEL_AFD\\AFD",
+  "devices": [
+    {
+      "description": "REP_01",
+      "tipo": "controlid",
+      "ip": "http://192.168.0.169",
+      "user": "admin",
+      "password": "admin",
+      "ativo": true
+    },
+    {
+      "description": "EVO",
+      "tipo": "aiface",
+      "ip": "http://192.168.0.205",
+      "user": "admin",
+      "password": "12345",
+      "ativo": true
+    },
+    {
+      "description": "Intelbras",
+      "tipo": "rpc2",
+      "ip": "http://192.168.0.151",
+      "user": "admin",
+      "password": "admin",
+      "ativo": true
+    }
+  ]
+}
